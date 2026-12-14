@@ -1,3 +1,10 @@
+<a href="https://qifengweather.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/QFLogo-dark.png">
+    <img src="assets/QFLogo.png" alt="QiFeng Weather" width="225">
+  </picture>
+</a>
+
 # Diffusion-Based Reconstruction of Western North Pacific Surface Winds from CYGNSS for Tropical Cyclone Analysis
 
 Code examples and processed evaluation data accompanying the study. Version 1.0.0 is archived in [Zenodo](https://doi.org/10.5281/zenodo.23073928).
