@@ -9,7 +9,8 @@
 
 Code examples and processed evaluation data accompanying the study. Version 1.0.0 is archived in [Zenodo](https://doi.org/10.5281/zenodo.23073928).
 
-See [the reconstruction method and its limitations](https://qifengweather.com/research/#james-winds) on QiFeng Weather.
+Reconstruction method and limitations<br>
+<https://qifengweather.com/research/#james-winds>
 
 ## Contents
 
