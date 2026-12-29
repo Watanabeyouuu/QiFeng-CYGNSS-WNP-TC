@@ -7,7 +7,7 @@
 
 # Diffusion-Based Reconstruction of Western North Pacific Surface Winds from CYGNSS for Tropical Cyclone Analysis
 
-[Xinhai Han（韩心海）](https://qifengweather.com/xinhai-han) · [Publications / 论文](https://qifengweather.com/xinhai-han#papers) · [BibTeX](https://qifengweather.com/xinhai-han/publications.bib) · [QiFeng / 栖风](https://qifengweather.com/research/) · [ORCID](https://orcid.org/0000-0002-8943-3149)
+[Xinhai Han（韩心海）](https://qifengweather.com/xinhai-han) · [Publications / 论文](https://qifengweather.com/xinhai-han#papers) · [Full list on GitHub / 完整目录](https://github.com/Watanabeyouuu/QiFeng-NRT-tools/blob/main/PUBLICATIONS.md) · [BibTeX](https://qifengweather.com/xinhai-han/publications.bib) · [QiFeng / 栖风](https://qifengweather.com/research/) · [ORCID](https://orcid.org/0000-0002-8943-3149)
 
 Code examples and processed evaluation data accompanying the study. Version 1.0.0 is archived in [Zenodo](https://doi.org/10.5281/zenodo.23073928).
 
